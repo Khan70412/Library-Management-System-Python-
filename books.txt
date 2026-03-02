@@ -1,0 +1,7 @@
+CS101,Programming Fundamentals,Dr. Ali Al-Kuwari,2020
+CS102,Data Structures,Dr. Hamad Al-Mansoori,2021
+CS103,Databases,Dr. Saad Al-Mutairi,2022
+CS104,Operating Systems,Dr. Faisal Al-Dosari,2023
+CS105,CMPS 151,Ali,2024
+CS107,CMPS 251,Ahmed,2025
+B001,b1,b1,2026
