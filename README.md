@@ -76,3 +76,9 @@ Enter the number for the action you want. All data is **saved automatically** wh
 - No user authentication or roles
 - Borrow records have no timestamps or due dates
 
+## 👥 Contributors
+
+- **Anas Ali Khan**
+- **Ahmed**
+- **Ammar**
+
